@@ -1,0 +1,89 @@
+{
+  "name": "discover-ai",
+  "version": "0.1.0",
+  "description": "Discover advertised model IDs from agent tools and OpenAI-compatible gateways in one JSON format.",
+  "keywords": [
+    "model-discovery",
+    "ai-model-discovery",
+    "llm-discovery",
+    "agent-model-discovery",
+    "model-catalog",
+    "model-catalogue",
+    "llm-catalog",
+    "model-inventory",
+    "llm-inventory",
+    "list-models",
+    "model-list",
+    "model-listing",
+    "model-ids",
+    "catalog-normalization",
+    "models-api",
+    "model-aliases",
+    "deployment-id",
+    "deployment-aliases",
+    "upstream-model",
+    "openai-compatible",
+    "openai-gateway",
+    "ai-gateway",
+    "gateway-models",
+    "ai-models",
+    "llm-models",
+    "agent-models",
+    "ai",
+    "models",
+    "llm",
+    "llms",
+    "language-models",
+    "agents",
+    "ai-agents",
+    "coding-agent",
+    "coding-agents",
+    "developer-tools",
+    "codex",
+    "codex-cli",
+    "cursor",
+    "cursor-agent",
+    "grok-build",
+    "opencode",
+    "cli",
+    "json",
+    "npx",
+    "javascript",
+    "nodejs",
+    "esm"
+  ],
+  "homepage": "https://github.com/3rd-Eden/discover-ai#readme",
+  "bugs": {
+    "url": "https://github.com/3rd-Eden/discover-ai/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/3rd-Eden/discover-ai.git"
+  },
+  "license": "MIT",
+  "author": "Arnout Kazemier",
+  "type": "module",
+  "exports": {
+    ".": "./src/discover/index.js"
+  },
+  "bin": {
+    "discover-ai": "./bin/discover-ai.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "VISION.md"
+  ],
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "test": "node --test --test-reporter spec"
+  },
+  "dependencies": {
+    "commander": "15.1.0"
+  },
+  "devDependencies": {
+    "openai": "7.71.0"
+  }
+}
