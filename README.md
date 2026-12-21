@@ -156,3 +156,5 @@ If you already have an OpenAI-compatible client, pass it as `options.client` in 
 ## Help and license
 
 [Report an issue](https://github.com/3rd-Eden/discover-ai/issues) or see the [contribution guide](CONTRIBUTING.md) and [project vision](VISION.md). The [MIT license](LICENSE) applies.
+
+🧶 Built with [Visionairy](https://github.com/3rd-Eden/visionairy)
